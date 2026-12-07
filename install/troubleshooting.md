@@ -29,5 +29,6 @@ in `docker compose logs bridgr`.
 | `data add /files` says "not a full path: start it at the drive" | Windows' Git Bash changed `/files` into a Windows path. Run `data add` with no path; it means `/files`. |
 | The data window says "This Bridgr can't see any folders on the computer" | The drive line isn't in `compose.yaml` (install.md, step 4). Add it and start again with the same command as step 6, or upload a file instead. |
 | A question says "No data yet" | Add data first: Settings, Folders, or `data add /files` ([terminal.md](terminal.md)). |
+| Settings, Updates says an update didn't complete, or "Automatic updates are off" | [updates.md](updates.md), "When something goes wrong". |
 
 Still stuck? Reply to the licence email.

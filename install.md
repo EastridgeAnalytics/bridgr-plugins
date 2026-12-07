@@ -158,6 +158,7 @@ comes after, with the connect line in the [README](README.md).
 - **A web address later:** [install/address.md](install/address.md), D.
 - **A mailbox** is optional: Settings, Mailbox, whenever the company wants Bridgr to send email.
 - **Update:** change the version on the `image:` line, then `docker compose pull && docker compose up -d`. Data stays.
+  Or let the owner update from Settings with one click: [install/updates.md](install/updates.md).
 - **Start at boot:** `sudo systemctl enable docker`. Bridgr restarts by itself.
 - **Back up:** the `bridgr-data` Docker volume.
 - **Cancel or change the card:** the manage link in the licence email. Bridgr pauses when the paid period ends;
