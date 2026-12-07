@@ -41,7 +41,7 @@ for h in bridgr-platform.com pzfnbvxroyocwlwryleq.supabase.co registry.bridgr-pl
 
 ## If you sign in with Claude
 
-Bridgr ships the Claude Code CLI in its image. You do not need npm access to install the CLI on the Bridgr host. Anthropic lists the following sign-in hosts in its [Claude Code firewall guide](https://code.claude.com/docs/en/network-config). The exact set for Bridgr's bundled version has not been confirmed with a signed-in account.
+Bridgr ships the Claude Code CLI in its image. You do not need npm access to install the CLI on the Bridgr host. Anthropic lists the following sign-in hosts in its [Claude Code firewall guide](https://code.claude.com/docs/en/network-config). The CLI in Bridgr 1.0-rc36 starts sign-in at `claude.com`. We have not confirmed the full sign-in and token refresh flow in Bridgr.
 
 | Host | Why it connects | What breaks if blocked | When to allow |
 |---|---|---|---|
@@ -57,5 +57,5 @@ Bridgr ships the Claude Code CLI in its image. You do not need npm access to ins
 |---|---|---|---|
 | `get.docker.com`, `download.docker.com` | Downloads the Linux Docker installer and packages. | The Docker install path in the guide fails. | Optional. When installing Docker Engine this way. Your OS package mirrors may also be needed and follow your OS network policy. |
 | `desktop.docker.com` | Downloads Docker Desktop for Mac or Windows. | The Docker Desktop installer cannot download. | Optional. When downloading Docker Desktop. |
-| `auth.docker.io`, `registry-1.docker.io`, plus Docker Hub's image download hosts | Authenticates and pulls `caddy:2.11-alpine`. | Docker cannot pull the HTTPS service image. | Optional. When pulling Caddy for a domain. See [Docker's allowlist](https://docs.docker.com/desktop/enterprise/allow-list/) for download hosts. |
+| `auth.docker.io`, `registry-1.docker.io`, plus Docker Hub download hosts such as `production.cloudfront.docker.com` | Authenticates and pulls `caddy:2.11-alpine`. | Docker cannot pull the HTTPS service image. | Optional. When pulling Caddy for a domain. Check [Docker's allowlist](https://docs.docker.com/desktop/enterprise/allow-list/) for download hosts. |
 | `acme-v02.api.letsencrypt.org` and any configured or fallback certificate provider | Caddy obtains and renews the site's HTTPS certificate. | Automatic certificate issuance or renewal fails if Caddy cannot reach any configured issuer. | Optional. When Caddy manages the domain certificate. See [Caddy's Automatic HTTPS guide](https://caddyserver.com/docs/automatic-https). |
