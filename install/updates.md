@@ -24,14 +24,8 @@ Run these in the folder that holds `compose.yaml`.
 3. Check: `docker compose ps` lists `bridgr-updater` as running, and Settings, Updates no longer says "Automatic
    updates are off".
 
-The server must reach these addresses over HTTPS (port 443):
-
-| Address | Why |
-|---|---|
-| `registry.bridgr-platform.com` | New versions are downloaded from here |
-| `pkg-containers.githubusercontent.com` | The registry sends the download itself from here |
-| `pzfnbvxroyocwlwryleq.supabase.co` | The licence check, which also says when a new version is ready |
-| `us.i.posthog.com` | Only if the owner turned on diagnostics |
+Updates need the licence service, the Bridgr registry and its image download host. See the
+[network requirements](network.md) for the hostnames and a connection test.
 
 ## What an update does
 
@@ -48,7 +42,7 @@ Settings, Updates shows each step and the result.
 
 | What you saw | What to do |
 |---|---|
-| "The update to … did not complete. Bridgr rolled back to …" | Bridgr is working on its previous version. Nothing to do now. Usually the server couldn't reach an address above during the update. Check, then press Update now again. |
+| "The update to … did not complete. Bridgr rolled back to …" | Bridgr is working on its previous version. Check the update hosts in the [network requirements](network.md). Then press Update now again. |
 | "The update … did not complete. Ask your installation operator to check the updater log." | Nothing changed. `docker compose logs --tail 50 bridgr-updater` shows why. |
 | "The updater could not restore a healthy version" | Run `docker compose up -d bridgr`, then `docker compose logs --tail 50 bridgr-updater`, and reply to the licence email with what it says. |
 | Settings still says "Automatic updates are off" | Step 1 wasn't saved, or Bridgr wasn't restarted with step 2. |

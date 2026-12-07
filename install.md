@@ -28,6 +28,8 @@ Windows runs them in Git Bash.
 
 ## Before you start
 
+On a restricted network, check the [network requirements](install/network.md) before installing.
+
 Ask these, one at a time. Skip any the person already answered.
 
 1. "Do you have the Bridgr licence email? The subject is *Your Bridgr licence key*. Where are its two attachments
