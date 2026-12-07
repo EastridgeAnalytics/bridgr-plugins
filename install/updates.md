@@ -29,6 +29,7 @@ The server must reach these addresses over HTTPS (port 443):
 | Address | Why |
 |---|---|
 | `registry.bridgr-platform.com` | New versions are downloaded from here |
+| `pkg-containers.githubusercontent.com` | The registry sends the download itself from here |
 | `pzfnbvxroyocwlwryleq.supabase.co` | The licence check, which also says when a new version is ready |
 | `us.i.posthog.com` | Only if the owner turned on diagnostics |
 
