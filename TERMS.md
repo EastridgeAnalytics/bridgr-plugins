@@ -61,7 +61,7 @@ and for having the right to let it read what it reads.
 
 Diagnostics are on by default. While they are on, Bridgr sends the names, email addresses and roles of people who sign in, your company name, pages used and clicks, screen recordings with password and key fields hidden, errors and server logs, AI questions and answers, and assistant tool calls and their results. This can include company data.
 
-This information goes to Eastridge's PostHog in the United States so we can support you and fix problems. Your Bridgr owner can turn diagnostics off at any time in Settings. This stops new collection at once. It does not recall information already sent. Your company is responsible for telling its staff about diagnostics.
+This information goes to Eastridge's PostHog in the United States so we can support you and fix problems. Your Bridgr owner can turn diagnostics off at any time in Settings. This stops new collection on the server and in the owner's current screen at once. Other open screens stop when they next check the setting. It does not recall information already sent. Your company is responsible for telling its staff about diagnostics.
 
 ## 5. Third parties
 
