@@ -16,6 +16,9 @@ A local install needs no inbound firewall rules. Open Bridgr at `http://localhos
 | `us.i.posthog.com` | Receives optional Bridgr diagnostics when configured for the US endpoint. | Those diagnostics cannot be sent. | Optional. Only if diagnostics are on. Use the configured host if different. |
 | `slack.com` | Posts messages for the Slack integration. | Bridgr cannot post Slack replies. | Optional. Only if using Slack. |
 | `cloud.langfuse.com` | Receives traces when Langfuse is configured with its default host. | Traces cannot be sent. | Optional. Only if using Langfuse. Use the configured host if different. |
+| `imap.gmail.com` or `outlook.office365.com`, plus `login.microsoftonline.com` for Microsoft 365 | Reads the company mailbox Bridgr answers emailed questions from. | Emailed questions are not picked up. | Optional. Only if Bridgr reads its own company mailbox. Use your `BRIDGR_MAIL_IMAP_HOST` if set. |
+| `mcp.hubspot.com` | Reads HubSpot when the HubSpot connector is added. | The HubSpot source cannot be read. | Optional. Only if using the HubSpot connector. |
+| Your databases and file stores | Bridgr reads the data sources you connect, such as Postgres, SQL Server or S3. | That source cannot be read or mapped. | Allow each source you connect, on its own port (for example 5432 or 1433). |
 
 Hosted email inbox provisioning uses `api.agentmail.to` from the operator's computer. It is not a standard Bridgr server rule. The Bridgr mail relay uses the Supabase host above.
 
