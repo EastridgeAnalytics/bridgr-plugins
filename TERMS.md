@@ -1,6 +1,6 @@
 # Bridgr Licence Terms
 
-Version 2026-11-11.2.
+Version 2026-12-08.1.
 
 These terms are an agreement between Eastridge Analytics LLC ("Eastridge", "we") and the company that subscribes to
 Bridgr ("Customer", "you"). They apply to Bridgr in every form: the software image you run on your own server
@@ -56,6 +56,12 @@ Bridgr to you, and handle it as our privacy notice at https://www.bridgr-platfor
 
 Bridgr reads your systems with the access you give it. You are responsible for giving it only the access you intend,
 and for having the right to let it read what it reads.
+
+## Diagnostics
+
+Diagnostics are on by default. While they are on, Bridgr sends the names, email addresses and roles of people who sign in, your company name, pages used and clicks, screen recordings with password and key fields hidden, errors and server logs, AI questions and answers, and assistant tool calls and their results. This can include company data.
+
+This information goes to Eastridge's PostHog in the United States so we can support you and fix problems. Your Bridgr owner can turn diagnostics off at any time in Settings. This stops new collection on the server and in the owner's current screen at once. Other open screens stop when they next check the setting. It does not recall information already sent. Your company is responsible for telling its staff about diagnostics.
 
 ## 5. Third parties
 
